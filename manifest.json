@@ -1,8 +1,8 @@
 {
-  "versionCode": 103,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/fluxtvapp/tunnel-tv-releases/releases/download/1.3/tunnel-1.3.apk",
-  "sha256": "811bcca56345abb0eefd45ffd2c9ccd5e18a25a52cded7d5d5ff538f82611cb3",
-  "changelog": "Player: the next episode and the episode list right in the player, a button to fill the screen. Search: bigger posters and a clear button. History: the remove dialog no longer closes by itself.",
+  "versionCode": 104,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/fluxtvapp/tunnel-tv-releases/releases/download/1.4/tunnel-1.4.apk",
+  "sha256": "1ec5b42c5428325eca63b25b288ebe1ecfb9cf2eb3da4072ef6ad3141c3a073d",
+  "changelog": "New analyzer: when a site is not recognised at once, tunnel tries other ways and checks the whole path to the video, so many more sites work.",
   "minSupported": 1
 }
