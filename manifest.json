@@ -1,8 +1,8 @@
 {
-  "versionCode": 104,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/fluxtvapp/tunnel-tv-releases/releases/download/1.4/tunnel-1.4.apk",
-  "sha256": "1ec5b42c5428325eca63b25b288ebe1ecfb9cf2eb3da4072ef6ad3141c3a073d",
-  "changelog": "New analyzer: when a site is not recognised at once, tunnel tries other ways and checks the whole path to the video, so many more sites work.",
+  "versionCode": 105,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/fluxtvapp/tunnel-tv-releases/releases/download/1.5/tunnel-1.5.apk",
+  "sha256": "a25867a3e72bc7992f2d67aa26adbbb4a2bade4841e06f7ac10398fd7e2331d9",
+  "changelog": "Site analysis is more accurate. Unfinished films and series now show in Play Next on the TV home screen (classic Android TV) and start from where you stopped.",
   "minSupported": 1
 }
